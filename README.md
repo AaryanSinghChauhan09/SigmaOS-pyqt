@@ -13,3 +13,12 @@ PyQt desktop application runtime for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+```sh
+sigmaos-pyqt info                        runtime/binding detection
+sigmaos-pyqt env                         environment exports
+sigmaos-pyqt run <script.py> [args...]   run a script with the runtime
+sigmaos-pyqt check <module>              check a Python module import
+```

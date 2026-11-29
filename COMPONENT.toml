@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-pyqt"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "PyQt desktop application runtime"
+
+[contract]
+provides = ["pyqt"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test --offline"

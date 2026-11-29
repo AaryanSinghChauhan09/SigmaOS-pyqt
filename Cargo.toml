@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-pyqt"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS PyQt desktop application runtime"
+
+[lib]
+name = "sigmaos_pyqt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-pyqt"
+path = "src/main.rs"
