@@ -22,3 +22,7 @@ sigmaos-pyqt env                         environment exports
 sigmaos-pyqt run <script.py> [args...]   run a script with the runtime
 sigmaos-pyqt check <module>              check a Python module import
 ```
+
+## See Also
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
