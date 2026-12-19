@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pyqt-maintenance
-description: Maintain SigmaOS-pyqt (system): PyQt desktop application runtime
+description: "Maintain SigmaOS-pyqt (system): PyQt desktop application runtime"
 ---
 
 # SigmaOS-pyqt Maintenance & Parity Skill
