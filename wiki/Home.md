@@ -4,7 +4,7 @@ PyQt desktop application runtime
 
 ## Overview
 
-`SigmaOS-pyqt` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-pyqt` — PyQt desktop application runtime. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
