@@ -3,7 +3,7 @@ name = "sigmaos-pyqt"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS PyQt desktop application runtime"
+description = "PyQt desktop application runtime"
 
 [lib]
 name = "sigmaos_pyqt"
